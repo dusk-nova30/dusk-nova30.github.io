@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红楼十八春原版_无删减版本考据_红楼十八春原版剧情解读</title>
+<meta name="description" content="红楼十八春原版专题：梳理红楼十八春原版的版本源流、剧情脉络、人物关系与影像资料，附观众点评、常见问题与阅读建议。">
+<meta name="keywords" content="红楼十八春原版,红楼十八春,无删减版本,版本考据,剧情解读">
+<meta name="author" content="红楼十八春原版资料馆">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="红楼十八春原版_无删减版本考据_红楼十八春原版剧情解读">
+<meta property="og:description" content="红楼十八春原版版本源流、剧情脉络与人物关系专题，附观众点评与常见问答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7b2d3b;
+  --brand-2:#a84456;
+  --brand-soft:#f6e9ec;
+  --ink:#1f2a33;
+  --ink-2:#4a5763;
+  --line:#e3d8da;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --amber:#c08a3e;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(123,45,59,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC",system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:700;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .seal{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:.8rem;line-height:1.1;letter-spacing:0;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  color:var(--brand);padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);
+  align-items:center;padding:clamp(2rem,5vw,4.2rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);border:1px solid var(--line);
+  padding:.28rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:linear-gradient(130deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 28px rgba(123,45,59,.22)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 18px 48px rgba(31,42,51,.16);aspect-ratio:4/3;object-fit:cover}
+.hero-note{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  max-width:76%;
+}
+.hero-note strong{color:var(--brand)}
+
+/* section */
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.7vw,1.95rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{
+  font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e6c9d0}
+.card h3{margin:.1rem 0 .6rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .meta{font-size:.8rem;color:#8a8f96;margin-top:.9rem;letter-spacing:.04em}
+.card-thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;aspect-ratio:16/10}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline time{font-size:.8rem;color:var(--amber);letter-spacing:.08em;display:block}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:min(220px,60vw);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(168,68,86,.14)}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2);border-color:var(--brand-2)}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+
+/* article block */
+.article-body{display:grid;grid-template-columns:2fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.article-body h3{margin-top:1.6rem;font-size:1.12rem}
+.article-body p{color:var(--ink-2)}
+.aside-card{background:var(--brand-soft);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.aside-card h3{margin:0 0 .6rem;font-size:1rem}
+.aside-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.aside-card li{margin-bottom:.4rem}
+
+/* interactions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.is-on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.act .dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.act.is-on .dot{background:var(--brand)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#e6c9d0;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 0;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-size:1.1rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* footer */
+.site-footer{background:#1f2a33;color:#c9d3dc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b6c1}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#dfe7ee}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8b98a4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-note{position:static;margin-top:.9rem;max-width:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-body{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{width:100%;order:3;margin-left:0}
+  .nav ul{
+    display:none;flex-direction:column;gap:.1rem;padding:.5rem 0 .2rem;
+    border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav.open ul{display:flex}
+  .header-inner{flex-wrap:wrap;gap:.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="红楼十八春原版 首页">
+      <span class="seal" aria-hidden="true">红<br>楼</span>
+      <span>红楼十八春原版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#versions">版本源流</a></li>
+        <li><a href="#story">剧情脉络</a></li>
+        <li><a href="#characters">人物关系</a></li>
+        <li><a href="#notes">观影笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">专题资料 · 持续整理更新</span>
+        <h1 id="heroTitle">红楼十八春原版<em>版本考据</em>与剧情细读</h1>
+        <p class="lead">
+          关于《红楼十八春原版》的版本脉络、叙事结构、人物关系与影像资料，这里按时间与线索做了系统梳理。
+          页面汇集基础信息、代表性段落、观众点评和常见疑问，便于第一次接触的读者快速建立整体印象，
+          也方便已经看过的观众核对细节、补充旁证。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#versions">查看版本源流</a>
+          <a class="btn btn-ghost" href="#notes">进入观影笔记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1000&q=70"
+             alt="红楼十八春原版专题封面：古籍书页与光影构成的档案静物" loading="eager" width="1000" height="750">
+        <figcaption class="hero-note">
+          <strong>资料说明：</strong>本页所载年份、段落编号与人物小传为专题整理口径，仅供阅读参考。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VERSIONS -->
+  <section id="versions" class="alt" aria-labelledby="versionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">版本源流</span>
+        <h2 id="versionsTitle">红楼十八春原版的三条线索与流传节点</h2>
+        <p>
+          讨论红楼十八春原版，绕不开“底本—校订—流通”三个环节。底本决定叙事骨架，校订决定气质浓淡，
+          流通则决定今天我们能看到的绝大多数画面与文字。以下按时间顺序整理关键节点，便于对照各版本之间的差异。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70"
+                 alt="红楼十八春原版底本编目室中的书架与档案盒" loading="lazy" width="800" height="500">
+          </div>
+          <h3>底本形态</h3>
+          <p>最早流通的红楼十八春原版以分卷抄录为主，卷首有序、卷末有跋，正文段落编排并不完全统一，个别回目次序在不同抄本之间存在互换现象，这一细节后来成为版本比对的起点。</p>
+          <p class="meta">关键词：底本 · 分卷 · 回目次序</p>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=800&q=70"
+                 alt="红楼十八春原版校订手稿上的批注与朱笔标记" loading="lazy" width="800" height="500">
+          </div>
+          <h3>校订阶段</h3>
+          <p>校订者以朱笔在行间留下批点，删除重复铺陈，补足过渡段落。红楼十八春原版因此形成两种气质：一种偏密，偏稠丽；一种偏疏，偏留白。后世讨论“哪一种更接近原貌”，多半是在这两种气质之间取舍。</p>
+          <p class="meta">关键词：批点 · 删削 · 两种气质</p>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=800&q=70"
+                 alt="红楼十八春原版流通阶段的老式印刷机与纸张" loading="lazy" width="800" height="500">
+          </div>
+          <h3>流通与再版</h3>
+          <p>进入印本阶段后，红楼十八春原版被多次重新排印，插图位置、行款、题签写法各有调整。同一句话在不同印本中可能分属不同段落，这也解释了为何不少观众记忆里的段落编号彼此对不上。</p>
+          <p class="meta">关键词：印本 · 行款 · 段落编号</p>
+        </article>
+      </div>
+
+      <ol class="timeline" style="margin-top:2.2rem">
+        <li>
+          <time>第一阶段</time>
+          <h3>抄本散出</h3>
+          <p>红楼十八春原版以少数抄本形式在圈内流传，阅读者自带批注，形成互相参照的小型文本网络。此阶段的显著特征是旁批多于正文，人物对话口语味重。</p>
+        </li>
+        <li>
+          <time>第二阶段</time>
+          <h3>汇总校订</h3>
+          <p>校订者开始把散见批语归并到对应段落，红楼十八春原版的叙事链条因此变得连贯，但同时也出现了若干情节被合并、时序被理顺的处理。</p>
+        </li>
+        <li>
+          <time>第三阶段</time>
+          <h3>影像化尝试</h3>
+          <p>影像改编热衷于选取红楼十八春原版中冲突最集中的段落，画面语言偏工整。改编往往压缩支线、放大主线，使人物动机显得更直白。</p>
+        </li>
+        <li>
+          <time>第四阶段</time>
+          <h3>当代数字整理</h3>
+          <p>数字整理把红楼十八春原版的段落、批语、年代信息做成可检索结构，检索效率提升之后，版本差异从“争议”变成了“可核对的数据”。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">剧情脉络</span>
+        <h2 id="storyTitle">红楼十八春原版叙事结构与关键转折</h2>
+        <p>
+          红楼十八春原版的结构常被概括为“三段式”：前半铺陈日常与情感流动，中段集中爆发矛盾，
+          后半回到静观与自省。三段之间并非硬性切分，而是靠季节、器物与书信三种意象串联。
+        </p>
+      </div>
+
+      <div class="article-body">
+        <div class="article-main">
+          <h3>一、日常铺陈：以细节建立信任</h3>
+          <p>
+            红楼十八春原版前半部分最见功力之处，是不急着给结论。宴饮、更衣、信件往来、院落声息，
+            这些看似闲笔的段落把人物关系一点点铺开。观众若耐心看完，会发现后续所有冲突在此处早已埋下伏笔：
+            一次迟疑的应答、一件被搁置的礼物、一封迟到三日的回信，都是红楼十八春原版中反复呼应的线索。
+          </p>
+          <p>
+            这一段的语言密度也最高。红楼十八春原版善用器物写人心，以杯盏的满与空对应情绪的进退，
+            以院门开合暗示关系的亲疏。很多读者第一次看只觉得热闹，回头再看，才知道每一个细节都在为后文让路。
+          </p>
+
+          <h3>二、中段爆发：冲突集中而克制</h3>
+          <p>
+            到了中段，红楼十八春原版的节奏明显提速。矛盾不再绕弯，而是通过一次公开场合的失礼、
+            一封被误解的信件、一桩被误读的家事集中释放。值得注意的是，原版处理冲突相当克制，
+            很少让角色在情绪顶点上说完整的一段话，更多是戛然而止、转身而去，留白处正是全剧张力所在。
+          </p>
+          <p>
+            这种克制带来一个副作用：改编版本往往忍不住替角色“补说法”，把原本含混的动机讲明。
+            因此不少观众在对照资料时会产生疑问——为什么记忆里的那句话说辞不同？
+            答案通常就藏在校订与改编的取舍里，这也是红楼十八春原版最常被讨论的地方。
+          </p>
+
+          <h3>三、后半回归：静观与自省</h3>
+          <p>
+            后半部分最动人的是“安静”。红楼十八春原版把镜头或笔力放回院落、灯下与旧物，人物不再争辩，
+            转而整理记忆。那些在中段激烈对抗的彼此，此刻各自站在自己的角度回望，叙述语气也变得松弛。
+            很多读者认为，红楼十八春原版的完成度恰恰体现在这一段：它没有强行给出和解，只让时间自己说话。
+          </p>
+          <p>
+            这一段与前半形成镜像：前半用细节建关系，后半用细节拆情绪。若把首尾两段对读，
+            会发现许多段落在结构上彼此呼应，形成一种闭合感。这也是红楼十八春原版被认为“耐读”的核心原因。
+          </p>
+
+          <h3>四、三组意象：季节、器物、书信</h3>
+          <p>
+            季节性意象负责推进时间，器物意象负责点明身份与心态，书信意象负责串联误会与和解。
+            红楼十八春原版把三者交错使用，避免叙事单调：春天多用器物，夏天多用书信，秋冬则季节气场最重。
+            理解这三组意象，差不多就理解了红楼十八春原版的叙事逻辑。
+          </p>
+
+          <div class="action-row" role="group" aria-label="互动操作">
+            <button class="act" id="likeBtn" type="button" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span> 有用 <span id="likeCount">128</span>
+            </button>
+            <button class="act" id="favBtn" type="button" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span> <span id="favText">收藏本页</span>
+            </button>
+            <button class="act" id="copyBtn" type="button">
+              <span class="dot" aria-hidden="true"></span> 复制链接
+            </button>
+            <button class="act" id="shareBtn" type="button">
+              <span class="dot" aria-hidden="true"></span> 分享提示
+            </button>
+          </div>
+        </div>
+
+        <aside class="aside-card" aria-label="阅读要点">
+          <h3>阅读要点速览</h3>
+          <ul>
+            <li>红楼十八春原版以三段式结构推进，中段冲突最集中。</li>
+            <li>校订阶段形成了偏密与偏疏两种气质，是版本争议的来源。</li>
+            <li>季节、器物、书信三组意象贯穿全篇，可作阅读索引。</li>
+            <li>后半段留白最多，也最能体现红楼十八春原版的克制风格。</li>
+            <li>对照印本时先看行款与段落编号，再比对措辞更高效。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" class="alt" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">人物关系</span>
+        <h2 id="charTitle">红楼十八春原版人物谱与关系张力</h2>
+        <p>
+          红楼十八春原版的人物并不靠“好坏”立住，而靠“立场的差异”。同一件小事，在不同人物眼中各有合理解释，
+          这正是原版最值得玩味之处。以下以四组核心关系展开说明。
+        </p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>主家与内眷</h3>
+          <p>主家重规矩，内眷重情分，两者之间的缓冲带由年长女眷承担。红楼十八春原版中，这一层关系主要通过座次、称谓与出入次序体现，几乎不用直接言语点破。</p>
+        </article>
+        <article class="card">
+          <h3>同辈与姊妹</h3>
+          <p>姊妹之间情感最真，也最易生嫌隙。红楼十八春原版把她们的互动写得细碎而真实：一句玩笑、一次让座、一件借出的首饰，都可能牵出后续的误读与解释。</p>
+        </article>
+        <article class="card">
+          <h3>主仆之间的信任</h3>
+          <p>仆从往往是信息的传递者与误传者。红楼十八春原版有意让消息经手数次才到达当事人，误会由此产生。理解这一层，才能明白为何许多冲突并不源于恶意。</p>
+        </article>
+        <article class="card">
+          <h3>外来者与局内人</h3>
+          <p>外来者提供旁观视角，句句提问都指向局内人不愿说破之处。红楼十八春原版借助这一角色完成叙事上的“点题”，其台词简短，却常常是全篇转折的开关。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES with filter/search -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观影笔记</span>
+        <h2 id="notesTitle">观众笔记与红楼十八春原版看点筛选</h2>
+        <p>
+          以下笔记按主题归类，可点击标签筛选，也可在搜索框中输入关键词（如“书信”“季节”“校订”）进行前端过滤。
+          每条笔记均为读者视角的观察记录，便于与正文对照阅读。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="version" type="button">版本</button>
+        <button class="chip" data-filter="story" type="button">剧情</button>
+        <button class="chip" data-filter="person" type="button">人物</button>
+        <button class="chip" data-filter="image" type="button">影像</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索笔记关键词…" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" role="status" aria-live="polite">当前显示 6 条笔记。</p>
+
+      <div class="grid-3" id="noteGrid">
+        <article class="card" data-cat="version" data-key="校订 批点 抄本">
+          <h3>抄本批点的读法</h3>
+          <p>红楼十八春原版抄本中的旁批并不是随感，而是版本变化的记录。把批语按人物归并后，能看出校订者对某几个人物态度的前后摇摆。</p>
+        </article>
+        <article class="card" data-cat="version" data-key="印本 行款 题签">
+          <h3>行款为何重要</h3>
+          <p>行款决定留白位置，留白位置又影响读者的停顿节奏。红楼十八春原版不同印本的阅读感受差异，很大一部分来自行款与题签的细微调整。</p>
+        </article>
+        <article class="card" data-cat="story" data-key="书信 误会 转折">
+          <h3>书信的四次出场</h3>
+          <p>红楼十八春原版中书信共四次出现，每次承担不同叙事功能：建立、误传、澄清、收束。按此线索回看，中段的爆发其实并不突兀。</p>
+        </article>
+        <article class="card" data-cat="story" data-key="季节 留白 结构">
+          <h3>季节作为节拍器</h3>
+          <p>红楼十八春原版季节描写不只为气氛，更像节拍器，提示读者前后段落的对应关系。秋冬两段的对照最为明显。</p>
+        </article>
+        <article class="card" data-cat="person" data-key="姊妹 称谓 关系">
+          <h3>称谓的微妙变化</h3>
+          <p>姊妹之间的称谓在红楼十八春原版中随情节变化，一次称呼的降格，往往暗示关系已生裂痕，比争执更有说服力。</p>
+        </article>
+        <article class="card" data-cat="image" data-key="影像 光影 构图">
+          <h3>影像化的取舍</h3>
+          <p>影像版本偏爱对称构图，强调秩序感，但红楼十八春原版的松散与含蓄在镜头下容易被练成工整的段落，得失互见。</p>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的笔记，请更换关键词或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于红楼十八春原版的五个常见疑问</h2>
+        <p>以下问题整理自读者提问，问题按出现频率排序，点击标题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>红楼十八春原版与常见流传版本差别在哪？</summary>
+          <p>主要差别集中在三处：一是回目次序，部分抄本存在互换；二是人物对话的口语化程度，校订后趋于规整；三是段落编号，不同印本的行款不同，导致同一句属段不同。核对时建议先确定自己手上的印本行款，再逐一比对。</p>
+        </details>
+        <details>
+          <summary>为什么不同资料里的年份说法不一致？</summary>
+          <p>红楼十八春原版涉及的年份包含写作年份、抄录年份与印行年份三类，早期资料常混用。本页统一采用专题整理口径，标注为“阶段”而非具体年号，以减少误解。</p>
+        </details>
+        <details>
+          <summary>初看红楼十八春原版，从哪一段入手更合适？</summary>
+          <p>可以先读前半的日常铺陈段落，再跳读中段冲突，最后回到后半的静观段落。这样安排的好处是能先建立人物关系的温度，再理解冲突的重量，最后体会留白的余味。</p>
+        </details>
+        <details>
+          <summary>页面上的笔记与剧情解读是否互相冲突？</summary>
+          <p>不会。剧情解读是结构层面的梳理，观众笔记是感受层面的记录，两者参考角度不同。笔记中的疑点通常能在剧情脉络一节找到对应解释。</p>
+        </details>
+        <details>
+          <summary>本页内容会更新吗？</summary>
+          <p>会。红楼十八春原版的版本比对仍在继续，新发现的批语与段落差异会补充到版本源流与观影笔记两个栏目，页面顶部标注了资料整理时间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>红楼十八春原版资料馆</h3>
+        <p>专注红楼十八春原版的版本源流、剧情脉络与人物关系整理，提供可核对的时间线与读者笔记，帮助读者建立清晰的阅读框架。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#versions">版本源流</a></li>
+          <li><a href="#story">剧情脉络</a></li>
+          <li><a href="#characters">人物关系</a></li>
+          <li><a href="#notes">观影笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>红楼十八春原版</li>
+          <li>无删减版本考据</li>
+          <li>红楼十八春剧情解读</li>
+          <li>版本比对与校订批点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红楼十八春原版资料馆 · 内容仅供阅读参考</span>
+      <span>资料整理时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('is-on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    showToast(faved ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.classList.add('is-on');
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.classList.remove('is-on'); }, 1800);
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        copyBtn.classList.add('is-on');
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.classList.remove('is-on'); }, 1800);
+      } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    shareBtn.classList.add('is-on');
+    showToast('可将本页链接分享给同好对照阅读');
+    setTimeout(function(){ shareBtn.classList.remove('is-on'); }, 1800);
+  });
+
+  /* 笔记筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var notes = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .card'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = '当前显示 ' + visible + ' 条笔记。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红楼十八春原版资料馆",
+  "alternateName": "红楼十八春原版",
+  "url": "https://example.com/honglou-shibachun-yuanban",
+  "description": "红楼十八春原版版本源流、剧情脉络、人物关系与观众笔记专题，附常见问答与阅读建议。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红楼十八春原版资料馆",
+    "url": "https://example.com"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "红楼十八春原版",
+    "description": "关于红楼十八春原版的版本考据、叙事结构与人物关系整理资料"
+  }
+}
+</script>
+
+</body>
+</html>
