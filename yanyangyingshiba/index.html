@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>艳阳影视_在线影视观看平台_高清电影电视剧资源</title>
+<meta name="description" content="艳阳影视是专注高清影视在线观看的平台，提供热门电影、电视剧、纪录片与综艺海量片库，多端同步观看，片单持续更新，畅享大屏沉浸观影体验。">
+<meta name="keywords" content="艳阳影视,在线影视,高清电影,电视剧,影视平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e8622c;
+  --brand-deep:#b8401a;
+  --brand-soft:#fdf0e9;
+  --ink:#22242a;
+  --ink-2:#4a4e57;
+  --ink-3:#767b86;
+  --line:#e8e6e3;
+  --bg:#fbfaf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(34,36,42,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.btn{
+  display:inline-block;padding:.62em 1.5em;border-radius:999px;font-size:.95rem;
+  background:var(--brand);color:#fff;border:2px solid var(--brand);font-weight:600;
+  transition:background .25s,transform .25s,box-shadow .25s;cursor:pointer;
+}
+.btn:hover{background:var(--brand-deep);border-color:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(184,64,26,.28)}
+.btn:focus-visible{outline:3px solid #f5a37d;outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:#f0c4ad}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);box-shadow:none}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(251,250,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex-shrink:0}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:clamp(.5rem,1.6vw,1.5rem);align-items:center}
+nav.main a{font-size:.94rem;color:var(--ink-2);padding:.35rem .15rem;position:relative;transition:color .2s}
+nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--brand);transform:scaleX(0);transition:transform .25s;transform-origin:left}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep)}
+nav.main a:hover::after,nav.main a:focus-visible::after{transform:scaleX(1)}
+.toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid #f0c4ad;color:var(--brand-deep);
+  width:44px;height:44px;border-radius:10px;font-size:1.3rem;cursor:pointer;line-height:1;
+}
+.toggle:focus-visible{outline:3px solid #f5a37d;outline-offset:2px}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);overflow:hidden;background:
+  radial-gradient(900px 380px at 88% -10%,#fde3d5 0%,transparent 65%),
+  radial-gradient(700px 320px at 0% 110%,#e5eef7 0%,transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.hero .kicker{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-deep);background:var(--brand-soft);padding:.3rem .9rem;border-radius:999px;font-weight:700}
+.hero h1{font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.28;margin:1rem 0 .9rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,#fbd9c6 62%)}
+.hero p{color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.6rem .9rem;font-size:.82rem;color:var(--ink-2);box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+.hero-badge strong{color:var(--brand-deep);font-size:1rem}
+
+/* stats strip */
+.stats{background:var(--card);border-block:1px solid var(--line)}
+.stats ul{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stats b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-deep)}
+.stats span{font-size:.82rem;color:var(--ink-3)}
+
+/* section common */
+section.block{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .tag{font-size:.78rem;letter-spacing:.18em;font-weight:700;color:var(--brand);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,2rem);margin:.35rem 0 .7rem;font-weight:800;line-height:1.35}
+.sec-head p{color:var(--ink-2);font-size:.96rem}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tab{
+  padding:.42em 1.1em;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tab:hover{border-color:#f0c4ad;color:var(--brand-deep)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.tab:focus-visible{outline:3px solid #f5a37d;outline-offset:2px}
+
+/* catalog grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c4ad}
+.card figure{position:relative;overflow:hidden}
+.card figure img{aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .chip{
+  position:absolute;top:10px;left:10px;background:rgba(232,98,44,.94);color:#fff;
+  font-size:.72rem;padding:.18em .7em;border-radius:999px;font-weight:600;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;font-weight:700}
+.card-body p{font-size:.86rem;color:var(--ink-2);flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-3);margin-top:.3rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22em .85em;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3em;font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:#f0c4ad;color:var(--brand-deep)}
+.like-btn:focus-visible{outline:3px solid #f5a37d;outline-offset:2px}
+.like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty-msg{padding:2rem;text-align:center;color:var(--ink-3);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin-bottom:1rem;font-weight:800;line-height:1.35}
+.split p{color:var(--ink-2);margin-bottom:.9rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.3rem}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.fact b{display:block;color:var(--brand-deep);font-size:1.15rem}
+.fact span{font-size:.8rem;color:var(--ink-3)}
+
+/* quote / news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;gap:1.1rem;align-items:flex-start;transition:border-color .25s,box-shadow .25s;
+}
+.news-item:hover{border-color:#f0c4ad;box-shadow:var(--shadow)}
+.news-item time{flex-shrink:0;font-size:.8rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:8px;padding:.3rem .6rem;font-weight:600}
+.news-item h3{font-size:1rem;margin-bottom:.3rem}
+.news-item p{font-size:.87rem;color:var(--ink-2)}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq details[open]{border-color:#f0c4ad}
+.faq summary{
+  cursor:pointer;padding:1rem 3rem 1rem 1.2rem;font-weight:600;font-size:.95rem;list-style:none;position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .25s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:3px solid #f5a37d;outline-offset:-3px}
+.faq .ans{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* footer */
+footer.site{background:#24262c;color:#c9ccd3;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer .logo{color:#fff}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.05em}
+footer li{margin-bottom:.5rem;font-size:.86rem}
+footer a{transition:color .2s}
+footer a:hover{color:#f5a37d}
+.foot-bottom{border-top:1px solid #383b42;margin-top:2rem;padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.8rem;color:#8d919b}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#24262c;color:#fff;
+  padding:.7em 1.4em;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.35s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 20px rgba(184,64,26,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .split figure{order:-1}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 1.2rem 1.2rem}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:none}
+  nav.main a{display:block;padding:.85rem .2rem;font-size:.98rem}
+  nav.main a::after{display:none}
+  .stats ul{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .news-item{flex-direction:column;gap:.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="艳阳影视首页"><span class="dot" aria-hidden="true"></span>艳阳影视</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#catalog">片库精选</a></li>
+        <li><a href="#quality">观影体验</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">艳阳影视 · 在线观影</span>
+        <h1>艳阳影视，把<em>高清光影</em>装进每个悠闲夜晚</h1>
+        <p>艳阳影视聚合电影、剧集、纪录片与综艺等多元片库，以稳定的播放体验与清晰的分类导航，陪你在家解锁一场场沉浸式观影。无论是周末刷剧还是深夜独享，打开艳阳影视，好故事即刻开场。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#catalog">进入片库精选</a>
+          <a class="btn ghost" href="#quality">了解画质体验</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="艳阳影视家庭客厅大屏观影场景，影院座椅与暖色灯光氛围" width="1000" height="687" loading="eager">
+        <figcaption class="hero-badge"><strong>4K</strong> 超清画质 · 多端同步进度</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <div class="stats" aria-label="艳阳影视平台数据">
+    <div class="wrap">
+      <ul>
+        <li><b>12,000+</b><span>影片与剧集资源</span></li>
+        <li><b>98%</b><span>播放稳定成功率</span></li>
+        <li><b>4K/1080P</b><span>主流高清规格</span></li>
+        <li><b>7×24</b><span>客服与内容维护</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- catalog -->
+  <section class="block" id="catalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Catalog</span>
+        <h2>艳阳影视片库精选：按题材找到今晚的故事</h2>
+        <p>片库按都市、悬疑、纪录、家庭等题材组织，点击下方标签快速筛选，想看类型一目了然。所有条目均由内容团队人工分类，避免片单混杂。</p>
+      </div>
+      <div class="tabs" role="group" aria-label="影片题材筛选">
+        <button class="tab" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="都市" aria-pressed="false">都市情感</button>
+        <button class="tab" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+        <button class="tab" data-filter="纪录" aria-pressed="false">人文纪录</button>
+        <button class="tab" data-filter="家庭" aria-pressed="false">家庭生活</button>
+      </div>
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-type="都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60" alt="艳阳影视都市情感剧《长街灯火》城市夜景海报画面" loading="lazy" width="600" height="400">
+            <span class="chip">都市情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>三座城市、两代人的选择和重逢，把都市生活里细碎的温柔拍得克制又动人。</p>
+            <div class="meta"><span>剧集 · 36集</span>
+              <button class="like-btn" data-count="128" aria-pressed="false"><span aria-hidden="true">♡</span><b>128</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="艳阳影视悬疑推理电影《雾港回响》雨夜街巷氛围画面" loading="lazy" width="600" height="400">
+            <span class="chip">悬疑推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾港回响</h3>
+            <p>一桩旧案牵出港口小城的隐秘脉络，节奏紧凑，线索铺陈耐人寻味。</p>
+            <div class="meta"><span>电影 · 116分钟</span>
+              <button class="like-btn" data-count="94" aria-pressed="false"><span aria-hidden="true">♡</span><b>94</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=60" alt="艳阳影视人文纪录片《山河四季》自然山川与晨雾画面" loading="lazy" width="600" height="400">
+            <span class="chip">人文纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>山河四季</h3>
+            <p>跟随镜头穿越山川与村落，记录手艺人一年四季的劳作与守望。</p>
+            <div class="meta"><span>纪录片 · 8集</span>
+              <button class="like-btn" data-count="76" aria-pressed="false"><span aria-hidden="true">♡</span><b>76</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=60" alt="艳阳影视家庭生活剧《晚安厨房》厨房餐桌温馨场景" loading="lazy" width="600" height="400">
+            <span class="chip">家庭生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>晚安厨房</h3>
+            <p>一家小餐馆承接邻里悲欢，用一桌热饭疗愈每个晚归的人。</p>
+            <div class="meta"><span>剧集 · 24集</span>
+              <button class="like-btn" data-count="151" aria-pressed="false"><span aria-hidden="true">♡</span><b>151</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=60" alt="艳阳影视都市题材影片《天台来信》城市天台黄昏光线画面" loading="lazy" width="600" height="400">
+            <span class="chip">都市情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>天台来信</h3>
+            <p>两封写给陌生人的信，让三位年轻人在快节奏城市里重新认识自己。</p>
+            <div class="meta"><span>电影 · 102分钟</span>
+              <button class="like-btn" data-count="63" aria-pressed="false"><span aria-hidden="true">♡</span><b>63</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=60" alt="艳阳影视悬疑剧集《第七层档案》影院银幕与暗调光影" loading="lazy" width="600" height="400">
+            <span class="chip">悬疑推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七层档案</h3>
+            <p>档案馆深处的编号异常，引出跨越十年的推理迷局，悬念层层递进。</p>
+            <div class="meta"><span>剧集 · 20集</span>
+              <button class="like-btn" data-count="87" aria-pressed="false"><span aria-hidden="true">♡</span><b>87</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">该题材下的影片正在补充，欢迎稍后再来艳阳影视看看。</p>
+    </div>
+  </section>
+
+  <!-- quality split -->
+  <section class="block" id="quality">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=65" alt="艳阳影视大屏电视播放高清电影的家庭客厅场景" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <h2>从清晰度到播放流畅度，艳阳影视把体验做细</h2>
+        <p>艳阳影视支持多档清晰度自适应，网络波动时自动切换码率，减少等待与卡顿。播放页提供片头跳过、倍速、字幕切换与多端进度同步，手机上看一半，回到家接着投屏继续。</p>
+        <p>为了让查找更省力，艳阳影视为每部作品补齐了年份、地区、时长、题材等基础信息，并做了相似推荐。你在意的不仅是能看，更是找得顺、看得舒服。</p>
+        <div class="facts">
+          <div class="fact"><b>自适应码率</b><span>弱网也能连贯播放</span></div>
+          <div class="fact"><b>多端同步</b><span>手机、平板、电视接续</span></div>
+          <div class="fact"><b>字幕调节</b><span>字号与背景可切换</span></div>
+          <div class="fact"><b>片单收藏</b><span>想看的先收进清单</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- news -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Insights</span>
+        <h2>艳阳影视影视资讯与片单观察</h2>
+        <p>内容团队定期整理在播剧集走向、类型片趋势与观众口碑动向，帮你在海量片单里少走弯路。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">12月1日</time>
+          <div>
+            <h3>都市情感剧热度回升，生活流叙事更受青睐</h3>
+            <p>近期多部以普通职业为背景的剧集在艳阳影视收获较高完播率。观众更愿意为真实可感的人物关系停留，慢节奏、强细节的作品靠口碑自然扩散，也带动了相关题材片单的整体播放。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">11月26日</time>
+          <div>
+            <h3>悬疑短剧集数收缩，单集信息密度成为关键</h3>
+            <p>从艳阳影视的播放数据看，12至20集的悬疑剧更易形成连续追看。创作者把线索集中在前三集抛出，减少铺垫，观众在评论区讨论动机与伏笔的热情明显提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">11月18日</time>
+          <div>
+            <h3>人文纪录片被更多家庭加入周末片单</h3>
+            <p>纪录类内容在家庭场景中的播放占比上升，家长更倾向选择节奏舒缓、画面讲究的自然与手艺题材。艳阳影视据此在纪录片频道增加了主题合集，方便按主题连续观看。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">11月9日</time>
+          <div>
+            <h3>大屏投屏使用率提升，客厅观影成为习惯</h3>
+            <p>数据显示，晚间八点后通过投屏观看的比例持续增长。艳阳影视优化了投屏连接流程与遥控操作逻辑，让找片、选片、续播在电视端也能顺畅完成。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- how we curate -->
+  <section class="block" style="background:var(--brand-soft)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Curation</span>
+        <h2>艳阳影视如何挑选与整理每一部作品</h2>
+        <p>片库不是越多越好，能被找到、被看懂才有意义。我们从三个环节打磨内容组织方式。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>① 基础信息补全</h3>
+            <p>每部作品上线前核对片名、年份、时长、地区与题材标签，避免同名混淆，让搜索与筛选结果更准确。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>② 主题合集编排</h3>
+            <p>按季节、情绪、家庭场景等维度组合片单，例如冬日暖剧、周末亲子、深夜独享，减少选择困难。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>③ 口碑动态复盘</h3>
+            <p>结合播放完成度与观众反馈调整推荐位，把耐看的作品放到更显眼的位置，冷门佳片也有机会被看到。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="block faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于艳阳影视的常见问题</h2>
+        <p>点击问题即可展开答案，若仍有疑问，欢迎通过页面底部联系方式反馈。</p>
+      </div>
+      <details>
+        <summary>艳阳影视的片库会持续更新吗？</summary>
+        <div class="ans">会。内容团队按周整理新上线的电影、剧集与纪录片，并同步更新题材标签与合集，保证片单与页面信息一致。</div>
+      </details>
+      <details>
+        <summary>在手机上看到一半，如何在大屏继续？</summary>
+        <div class="ans">登录同一账号后，播放进度会自动同步。在电视端打开艳阳影视，从“继续观看”即可从上次位置接着播放，无需手动记录时间点。</div>
+      </details>
+      <details>
+        <summary>播放时画面卡顿怎么处理？</summary>
+        <div class="ans">可先在播放器内切换清晰度，平台会自动匹配带宽；若仍然卡顿，建议检查家庭网络或切换连接方式，通常可明显改善。</div>
+      </details>
+      <details>
+        <summary>片库里的分类标签由谁决定？</summary>
+        <div class="ans">由内容编辑依据作品主线和叙事重点人工归类。同一作品可能同时具备多个特征，我们优先标注最贴近观众搜索习惯的主标签。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- contact cta -->
+  <section class="block" id="contact" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>和艳阳影视一起，把好故事留在生活里</h2>
+        <p>如果你有想推荐的作品，或希望我们补充某类题材的合集，欢迎留言反馈。你的建议会进入内容团队的选题清单，成为下一期片单的一部分。</p>
+        <p>品牌合作、内容版权与媒体沟通，也可通过下方方式联系。我们会在工作日内回复每一条有效信息。</p>
+        <div class="hero-cta">
+          <button class="btn" id="copyBtn" type="button">复制联系邮箱</button>
+          <a class="btn ghost" href="#catalog">返回片库</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=65" alt="艳阳影视内容团队讨论影视片单的办公场景" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>艳阳影视</a>
+        <p style="margin-top:.8rem;font-size:.86rem;color:#a9adb6;max-width:22em">艳阳影视，专注高清影视在线观看与片单整理，让每次打开都有值得看的故事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#catalog">片库精选</a></li>
+          <li><a href="#quality">观影体验</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材频道</h4>
+        <ul>
+          <li><a href="#catalog">都市情感</a></li>
+          <li><a href="#catalog">悬疑推理</a></li>
+          <li><a href="#catalog">人文纪录</a></li>
+          <li><a href="#catalog">家庭生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@yanyang-film.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li>内容合作与版权沟通</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 艳阳影视 · 保留所有权利</span>
+      <span>页面信息以实际片库为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+      toggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* filter */
+  var tabs=document.querySelectorAll('.tab'),cards=document.querySelectorAll('#cardGrid .card'),empty=document.getElementById('emptyMsg');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.setAttribute('aria-pressed','false');});
+      tab.setAttribute('aria-pressed','true');
+      var f=tab.dataset.filter,shown=0;
+      cards.forEach(function(c){
+        var ok=(f==='all'||c.dataset.type===f);
+        c.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      empty.style.display=shown?'none':'block';
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.dataset.count,10),num=btn.querySelector('b'),ico=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=on?base+1:base;
+      ico.textContent=on?'♥':'♡';
+      if(on)showToast('已为《'+btn.closest('.card').querySelector('h3').textContent+'》点赞');
+    });
+  });
+
+  /* copy email */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var mail='hello@yanyang-film.example';
+    function done(){showToast('联系邮箱已复制：'+mail);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(done).catch(function(){showToast('邮箱：'+mail);});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=mail;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('邮箱：'+mail);}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"艳阳影视",
+  "url":"https://www.yanyang-film.example/",
+  "description":"艳阳影视是专注高清影视在线观看的平台，提供电影、电视剧、纪录片与综艺海量片库。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"艳阳影视",
+    "email":"hello@yanyang-film.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yanyang-film.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
